@@ -1,0 +1,15 @@
+{
+    "name": "Node22 + Radius CLI",
+
+    "dockerComposeFile": "../compose.yml",
+    "service": "devcontainer",
+    "workspaceFolder": "/workspace",
+
+    "shutdownAction": "stopCompose",
+
+    "customizations": {
+        "vscode": {
+            "extensions": []
+        }
+    }
+}
