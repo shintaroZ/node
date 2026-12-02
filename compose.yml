@@ -6,5 +6,6 @@ services:
 
     volumes:
       - .:/workspace:cached
+      - ${HOST_PROJECT_ROOT:-..}:/projects:cached
 
     command: sleep infinity

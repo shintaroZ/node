@@ -207,3 +207,23 @@ Shift + F5
 ↓
 F5
 ```
+
+## Start from Terminal
+
+`extension.js` は VS Code API を使用するため、`node extension.js` では起動できません。
+デバッグ実行を使わず、コンテナ内のターミナルから Extension Development Host を起動する場合は、以下を実行します。
+
+```bash
+code \
+    --extensionDevelopmentPath=/workspace/prompt-thumbnail-picker \
+    /projects/python-tool
+```
+
+`/projects/python-tool` は、`compose.yml` の `HOST_PROJECT_ROOT` でマウントした Python プロジェクトのパスに置き換えます。
+例えば、ホスト側で次のように起動した場合:
+
+```bash
+HOST_PROJECT_ROOT=/home/your-user/src/python-tool docker compose up -d
+```
+
+コンテナ内では `/projects/python-tool` として参照できます。起動した Extension Development Host で `prompts.tsv` を含む Python プロジェクトが開かれ、`Ctrl + Alt + P` で Picker を表示できます。
