@@ -1170,3 +1170,5 @@ module.exports = {
     activate,
     deactivate
 };
+
+const ciFailure = ""
