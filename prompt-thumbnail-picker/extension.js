@@ -1171,4 +1171,4 @@ module.exports = {
     deactivate
 };
 
-const ciFailure = ;
+const ciFailure = ""
