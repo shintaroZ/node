@@ -177,7 +177,7 @@ Picker では以下の操作が可能です。
 * HTTPS URL のサムネイル表示
 * `COPY` による Prompt のクリップボードコピー
 * `INSERT` による現在のエディタへの Prompt 挿入
-* hoge
+* hoge2
 
 ---
 
